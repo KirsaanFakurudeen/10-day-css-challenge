@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Full-width background image; position: relative makes it the reference box */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=1600&h=900&fit=crop") center / cover no-repeat;
+}
+
+/* Dark layer over the image so the text is readable */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Centre the text block on top of the image */
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+.hero-content p {
+  margin: 0 0 24px;
+  font-size: 1.2rem;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #f59e0b;
+  color: #1f2937;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+.hero-btn:hover {
+  background: #fbbf24;
+}
+
+.back {
+  position: fixed;
+  bottom: 14px;
+  left: 14px;
+  z-index: 10;
+  font: 600 14px/1 system-ui, sans-serif;
+  color: #4f46e5;
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
