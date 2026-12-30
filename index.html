@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Day CSS Challenge – Kirsaan F</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f8fafc; color: #1e1b4b; }
+    header { text-align: center; padding: 60px 20px 30px; }
+    header h1 { margin: 0 0 8px; font-size: 2.4rem; }
+    header p { margin: 0; color: #64748b; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; max-width: 1000px; margin: 0 auto; padding: 20px 20px 60px; }
+    .card { display: block; padding: 22px; background: #fff; border-radius: 14px; text-decoration: none; color: #1e1b4b; font-weight: 600; box-shadow: 0 4px 14px rgba(0,0,0,.06); transition: transform .25s, box-shadow .25s; }
+    .card span { display: block; margin-bottom: 6px; font-size: .8rem; letter-spacing: 2px; text-transform: uppercase; color: #0d9488; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(79,70,229,.15); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎯 10 Day CSS Challenge</h1>
+    <p>Spotknack · Kirsaan F · Click a day to view its output</p>
+  </header>
+  <main class="grid">
+    <a class="card" href="day-01/index.html"><span>Day 1</span>CSS Basics</a>
+    <a class="card" href="day-02/index.html"><span>Day 2</span>The Box Model</a>
+    <a class="card" href="day-03/index.html"><span>Day 3</span>Flexbox Fun</a>
+    <a class="card" href="day-04/index.html"><span>Day 4</span>Grid Layout</a>
+    <a class="card" href="day-05/index.html"><span>Day 5</span>Hover & Transition Effects</a>
+    <a class="card" href="day-06/index.html"><span>Day 6</span>Positioning</a>
+    <a class="card" href="day-07/index.html"><span>Day 7</span>Pseudo-classes & Pseudo-elements</a>
+    <a class="card" href="day-08/index.html"><span>Day 8</span>Responsive Design</a>
+    <a class="card" href="day-09/index.html"><span>Day 9</span>Animations</a>
+    <a class="card" href="day-10/index.html"><span>Day 10</span>Portfolio Section</a>
+  </main>
+</body>
+</html>
